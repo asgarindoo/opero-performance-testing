@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# K6 hasil output
+results/
+
+# Env files (jangan di-commit!)
+.env
+.env.*
+!.env.example

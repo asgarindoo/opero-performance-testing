@@ -1,0 +1,30 @@
+{
+  "name": "opero-performance-testing",
+  "version": "2.0.0",
+  "description": "K6 Performance Testing Suite — Overhead Cryptographic Isolation (V1 vs V2)",
+  "scripts": {
+    "test": "node index.js",
+    "v1": "node index.js --v=V1",
+    "v2": "node index.js --v=V2",
+    "report": "node analyze.js"
+  },
+  "keywords": [
+    "k6",
+    "performance-testing",
+    "multi-tenant",
+    "rls",
+    "cryptographic-isolation"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "dotenv-cli": "^8.0.0"
+  },
+  "dependencies": {
+    "canvas": "^3.2.3",
+    "chart.js": "^4.5.1",
+    "chartjs-node-canvas": "^5.0.0",
+    "csv-parser": "^3.2.1"
+  }
+}
