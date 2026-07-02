@@ -4,9 +4,9 @@ const fs = require("fs");
 
 // config
 const DATASET = {
-  D1: { limit: 10, label: "100 data" },
-  D2: { limit: 100, label: "1.000 data" },
-  D3: { limit: 1000, label: "10.000 data" },
+  D1: { limit: 10, label: "10 data" },
+  D2: { limit: 100, label: "100 data" },
+  D3: { limit: 1000, label: "1000 data" },
 };
 
 const SCENARIOS = ["D1", "D2", "D3"];
